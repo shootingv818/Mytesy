@@ -1,0 +1,16 @@
+node_modules/
+dist/
+capture-output/
+.playwright/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+cookies.json
+storage-state.json
+credentials.json
+otp.txt
+*.har
+
+offline-check/
