@@ -1,0 +1,29 @@
+{
+  "name": "mytesy-deep-web-capture",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Authorized, privacy-preserving multi-pass PWA capture toolkit",
+  "type": "module",
+  "bin": {
+    "mytesy-capture": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "capture": "tsx src/cli.ts",
+    "report": "tsx src/cli.ts report",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "commander": "^14.0.0",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
